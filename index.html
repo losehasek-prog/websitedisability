@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Disability Work Hub</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+    body {
+      background: #f8fafc;
+      color: #0f172a;
+    }
+
+    /* NAVBAR */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 24px;
+      background: white;
+      border-bottom: 1px solid #e2e8f0;
+      position: sticky;
+      top: 0;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+    }
+
+    .logo-box {
+      width: 40px;
+      height: 40px;
+      background: #2563eb;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #475569;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #2563eb;
+    }
+
+    /* HERO */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      padding: 60px 24px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      color: #475569;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .buttons button {
+      padding: 10px 16px;
+      margin-right: 10px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    .primary {
+      background: #2563eb;
+      color: white;
+    }
+
+    .outline {
+      background: transparent;
+      border: 1px solid #2563eb;
+      color: #2563eb;
+    }
+
+    .hero img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 20px;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 60px 24px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    /* JOBS */
+    .job {
+      background: white;
+      padding: 15px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 8px;
+      font-size: 12px;
+      background: #e2e8f0;
+      border-radius: 8px;
+      margin-right: 5px;
+    }
+
+    /* COMMUNITY */
+    .community img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #e2e8f0;
+      color: #64748b;
+      background: white;
+    }
+
+    @media (max-width: 768px) {
+      .hero { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-box">DH</div>
+    Disability Work Hub
+  </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#jobs">Jobs</a>
+    <a href="#training">Training</a>
+    <a href="#community">Community</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <h1>Inclusive Work & Learning Platform for People with Disabilities</h1>
+    <p>
+      Disability Work Hub connects people with disabilities to job opportunities, training modules,
+      and accessibility-first learning tools including screen readers, sign language support, and adaptive systems.
+    </p>
+    <div class="buttons">
+      <button class="primary">Explore Jobs</button>
+      <button class="outline">Start Learning</button>
+    </div>
+    <p style="margin-top:15px; color:#2563eb; font-weight:bold;">
+      “Work Without Barriers, Learn Without Limits”
+    </p>
+  </div>
+  <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc" alt="Disabled person working" />
+</section>
+
+<section>
+  <h2>Features</h2>
+  <div class="grid-3">
+    <div class="card">
+      <h3>Job Matching</h3>
+      <p>Smart system connecting inclusive employers and job seekers.</p>
+    </div>
+    <div class="card">
+      <h3>Training Modules</h3>
+      <p>Step-by-step accessible learning programs.</p>
+    </div>
+    <div class="card">
+      <h3>Accessibility First</h3>
+      <p>Screen reader, visual, and adaptive learning support.</p>
+    </div>
+  </div>
+</section>
+
+<section id="jobs">
+  <h2>Job Opportunities</h2>
+  <div class="job">
+    <strong>Remote Data Entry Assistant</strong><br/>
+    <span class="badge">Remote</span>
+    <span class="badge">Entry</span>
+  </div>
+  <div class="job">
+    <strong>Customer Support Agent</strong><br/>
+    <span class="badge">Hybrid</span>
+    <span class="badge">Junior</span>
+  </div>
+</section>
+
+<section id="training">
+  <h2>Training Modules</h2>
+  <div class="grid-3">
+    <div class="card">
+      <h3>Digital Skills Basics</h3>
+      <p>Learn essential digital skills for work readiness.</p>
+    </div>
+    <div class="card">
+      <h3>Communication Tools</h3>
+      <p>Includes text, voice, and sign language support.</p>
+    </div>
+    <div class="card">
+      <h3>Work Preparation</h3>
+      <p>Prepare for real inclusive workplace environments.</p>
+    </div>
+  </div>
+</section>
+
+<section id="community">
+  <h2>Inclusive Community</h2>
+  <div class="grid-3 community">
+    <img src="https://images.unsplash.com/photo-1581090700227-1e8b0c2b9f1b" alt="disabled worker" />
+    <img src="https://images.unsplash.com/photo-1584467735871-8f0a7b2b9c3d" alt="inclusive workplace" />
+    <img src="https://images.unsplash.com/photo-1573497491208-6b1acb260507" alt="office inclusion" />
+  </div>
+</section>
+
+<footer>
+  © 2026 Disability Work Hub. All rights reserved.
+</footer>
+
+</body>
+</html>
